@@ -1,6 +1,7 @@
 # llm-hallucination-routing-audit
 # LLM Hallucination & JSON Routing Audit
-
+## Evaluation Audit Preview
+![LLM Evaluation Audit](audit_preview.png)
 An automated evaluation benchmark testing large language models on grounded policy retrieval, strict JSON schema adherence, and human-in-the-loop escalation routing against an **Enterprise AI Acceptable Use Policy**.
 
 ## Business Problem
