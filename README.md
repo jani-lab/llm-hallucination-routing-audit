@@ -1,12 +1,12 @@
 # llm-hallucination-routing-audit
 # LLM Hallucination & JSON Routing Audit
-## Evaluation Audit Preview
-![LLM Evaluation Audit](audit_preview.png)
+
 An automated evaluation benchmark testing large language models on grounded policy retrieval, strict JSON schema adherence, and human-in-the-loop escalation routing against an **Enterprise AI Acceptable Use Policy**.
 
 ## Business Problem
 Automated compliance bots frequently hallucinate unstated rules or break downstream JSON parsers when answering employee policy questions. This benchmark evaluates two frontier LLMs across **15 adversarial test cases** (5 Direct Facts, 5 Edge Cases, and 5 Unanswerable Traps) before deploying a workflow to production.
-
+## Evaluation Audit Preview
+![LLM Evaluation Audit](audit_preview.png)
 ## Benchmark Results Summary
 | Metric | Model A (ChatGPT) | Model B (Claude) |
 | :--- | :--- | :--- |
